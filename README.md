@@ -1,5 +1,7 @@
 # 记忆健康巡检模板（memory-health-template）
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
+
 给个人 AI Agent 的常驻记忆做体检：统计体积、找长流水账、揪过期条目、算健康分，
 再按清单瘦身并自测。中文为主，为个人/学生场景设计——一个人、一台电脑、零成本跑。
 
@@ -54,6 +56,13 @@ python3 check.py --json MEMORY.md ...   # 接定时任务/面板用
 - 每周一次自动巡检（`check.py --json` 接定时任务），分数掉 10 分以上就出瘦身清单。
 - 瘦身清单先给人看，人点头再执行；删除前备份，拿不准标记待定。
 - 每月做一次冷启动自测，题库随真实事项更新。
+
+## English
+
+A memory health-check template for personal AI agents: score resident memory
+files, find long log-style entries and expired items, slim them into topic
+archives while keeping one-line pointers, and verify with a cold-start test.
+Chinese-first, zero dependencies, read-only checker script included.
 
 ## 许可证
 

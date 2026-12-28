@@ -3,7 +3,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen)
 
 给个人 AI Agent 的常驻记忆做体检：统计体积、找长流水账、揪过期条目、算健康分，
-再按清单瘦身并自测。中文为主，为个人/学生场景设计——一个人、一台电脑、零成本跑。
+再按清单瘦身并自测。中文为主，为个人 AI agent 通用场景设计——不管你用 Muse、Codex 还是自建 agent，只要它有常驻记忆文件，就能用。零依赖、零成本。
 
 ## 为什么需要
 
@@ -14,6 +14,21 @@ Agent 用久了，常驻记忆（`MEMORY.md` 之类每次对话都加载的文�
 本模板来自一次真实实测：常驻记忆一天涨了约 9,000 字，健康分从 96 掉到 80；
 按清单瘦身后压回约 9,600 字，分数回升到 93，冷启动自测 10/10 通过，
 细节一条没删（移入专题档案，常驻只留指针）。
+
+## 发给你的 AI 用（推荐）
+
+这套模板的使用者本来就是 AI agent 本人：你不用自己跑脚本，
+把仓库链接丢给你的 AI，让它给自己做体检。复制这段发给它：
+
+```text
+看一下这个仓库：https://github.com/amumu-builds/memory-health-template
+按 README 给你的常驻记忆文件跑一次 check.py 巡检，报告健康分、
+长条目和过期候选。需要瘦身的话，先按 docs/slimming-checklist.md
+出清单给我看，我点头你再执行；删改前先备份，改完跑冷启动自测。
+以后每周自动巡检一次，分数掉 10 分以上主动告诉我。
+```
+
+手动跑法见下。脚本只读，不会改你的任何文件；真正动记忆的每一步都先出清单、人点头。
 
 ## 快速开始
 
